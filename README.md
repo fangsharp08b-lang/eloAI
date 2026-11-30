@@ -9,3 +9,5 @@ Official eloAI website source.
 - `assets/` — styles, app script, and logo
 
 The Windows installer is distributed separately as a GitHub Release asset. See `SETUP.md` for publishing instructions.
+
+<!-- Re-publish after removing the temporary custom domain. -->
